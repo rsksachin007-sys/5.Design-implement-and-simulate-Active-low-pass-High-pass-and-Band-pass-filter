@@ -75,32 +75,54 @@ Let Ri = Rf = 10 KΩ
 **LPF:**
   **CIRCUIT DIAGRAM**
 
+<img width="1600" height="810" alt="image" src="https://github.com/user-attachments/assets/e0b35b66-1a0e-4cfe-b953-2acc4cb939f5" />
+
 
   **MODEL GRAPH:**
 
+<img width="1600" height="791" alt="image" src="https://github.com/user-attachments/assets/8898f3d9-6c8e-4e1a-8763-137b9dcc9a52" />
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e7ba9eb9-685f-4e3f-8e8a-412d98a6907b" />
+
 
   **TABULATION:**
- 
+
+ <img width="1600" height="1122" alt="image" src="https://github.com/user-attachments/assets/a5dfc6b8-917a-4ff0-8ace-f4541c0aa7e8" />
+
 
 
 
 **HPF:**
   **CIRCUIT DIAGRAM**
 
+<img width="1600" height="867" alt="image" src="https://github.com/user-attachments/assets/725f553f-fad6-44b9-8cb1-203dc8eb6549" />
+
 
   **MODEL GRAPH:**
 
+<img width="1600" height="747" alt="image" src="https://github.com/user-attachments/assets/1d2e025a-ec89-4511-8687-933562a481c7" />
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/ef7b4180-417b-49f2-8a7a-187f7b4ff6e3" />
+
 
   **TABULATION:**
+
+<img width="1600" height="1088" alt="image" src="https://github.com/user-attachments/assets/d38bc4cc-557d-49dc-afc0-6e5726bc2407" />
 
   **BPF:**
   **CIRCUIT DIAGRAM**
 
+<img width="1600" height="833" alt="image" src="https://github.com/user-attachments/assets/3c51058c-312c-4ac4-902e-7adc7a8c6e26" />
+
 
   **MODEL GRAPH:**
 
+<img width="1600" height="906" alt="image" src="https://github.com/user-attachments/assets/3c6b197d-f105-44b4-a9a3-c6b4ba27e21c" />
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cb7d60a8-2e48-4e2e-b427-f1d38a7a144b" />
 
   **TABULATION:**
+<img width="1600" height="1070" alt="image" src="https://github.com/user-attachments/assets/a5070f03-bb70-4960-a9ea-1f39f77be4ff" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -113,7 +135,18 @@ Let Ri = Rf = 10 KΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+
+LOW PASS
+<img width="1027" height="740" alt="image" src="https://github.com/user-attachments/assets/dd93b1cb-204e-4b25-b68b-642f101ce877" />
+<img width="1275" height="1650" alt="image" src="https://github.com/user-attachments/assets/dc26e0cc-b7ba-4b24-a407-9cc9e29002f0" />
+HIGHPASS
+<img width="927" height="577" alt="image" src="https://github.com/user-attachments/assets/afc5dadd-7aea-4038-baf0-13a75be66b0c" />
+<img width="1275" height="1650" alt="image" src="https://github.com/user-attachments/assets/a9e4d80d-0746-4759-81d2-117708ea6fb2" />
+BAND PASS
+<img width="1022" height="787" alt="image" src="https://github.com/user-attachments/assets/566b98d4-9037-43a3-aa1a-f9017f200c01" />
+<img width="1275" height="1650" alt="image" src="https://github.com/user-attachments/assets/56b1499e-b7db-4906-919e-ff3fb038823d" />
+
+
 
 **RESULT:**
 Thus the Active Low pass, High pass and Band Pass Filters are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
